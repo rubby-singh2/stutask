@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Position Dark Dashboard</title>
+  <style>
+    /* ===== General Styles ===== */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121212;
+      color: #e0e0e0;
+    }
+    h2, h3 {
+      margin: 0 0 15px 0;
+    }
+    /* ===== Header ===== */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #1f1f1f;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 22px;
+      z-index: 1;
+      border-bottom: 2px solid #333;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    }
+    /* ===== Sidebar ===== */
+    .sidebar {
+      position: sticky;
+      top: 70px; /* below header */
+      left:5px;
+      width: 220px;
+      background-color: #1f1f1f;
+      padding: 20px;
+      float: left;
+      margin-right: 20px;
+      border-right: 2px solid #333;
+      height: calc(100vh - 70px); /* full height minus header */
+      overflow-y: auto;
+      overflow-x:auto;
+    }
+    .sidebar ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+    .sidebar ul li {
+      margin: 10px 0;
+      padding: 10px;
+      background-color: #2a2a2a;
+      border-radius: 5px;
+      cursor: pointer;
+     
+    }
+    .sidebar ul li:hover {
+      background-color: #3b3b3b;
+    }
+    /* ===== Main Content ===== */
+    .main {
+      margin-left: 260px; /* space for sidebar */
+      padding: 90px 20px 20px 20px; /* top padding for header */
+    }
+    /* ===== Content Boxes ===== */
+    .box {
+      width: 100%;
+      max-width: 400px;
+      height: 100px;
+      margin-bottom: 25px;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 18px;
+      border: 2px solid #444;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.6);
+    }
+    .static-box {
+      background-color: #2a2a2a;
+    } */
+    .relative-box {
+      position: relative;
+      top: 20px;
+      left: 20px;
+      background-color: #3b3b3b;
+      border-color: #555;
+    }
+    .relative-box-2 {
+      position: relative;
+      top: 10px;
+      left: -10px;
+      background-color: #444;
+      border-color: #666;
+    }
+    /* ===== Footer ===== */
+    footer {
+      background-color: #1f1f1f;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      clear: both;
+      border-top: 2px solid #333;
+    }
+
+    /* ===== Paragraph styling ===== */
+    p {
+      line-height: 1.2;
+      max-width: 1000px;  
+    }
+  </style>
+</head>
+<body>
+<header>Dark Dashboard Header (Fixed)</header>
+<div class="sidebar">
+  <h3>Menu</h3>
+  <ul>
+    <li>Home</li>
+    <li>Profile</li>
+    <li>Messages</li>
+    <li>Analytics</li>
+    <li>Settings</li>
+    <li>Help</li>
+  </ul>
+</div>
+<div class="main">
+  <h2>CSS Position </h2>
+  <div class="static-box box">Static Box - Default Position</div>
+  <div class="relative-box box">Relative Box - Moves from original</div>
+  <div class="relative-box-2 box">Another Relative Box</div>
+  </div>  
+  <p>This project demonstrates the use of different CSS position properties in a modern dark-themed dashboard. The header is fixed, the sidebar is sticky, and content boxes use static and relative positions. Scroll down to see the sticky sidebar in action.</p>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus sit amet interdum justo. Integer hendrerit metus a lectus eleifend, ac suscipit lorem pulvinar. Suspendisse potenti. Proin vitae ex sit amet turpis dapibus lacinia. Aliquam erat volutpat. Donec et ligula eu sapien egestas laoreet.</p>
+  <p>More content to scroll and see effects:</p>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus fermentum justo nec tellus placerat, ac laoreet sapien fringilla. Praesent hendrerit turpis vitae lorem tincidunt, et consectetur nulla dictum.</p>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec nec purus nec metus euismod lacinia. Suspendisse potenti. Vivamus nec eros nec justo malesuada porta.</p>
+
+<footer>Footer - Static &copy</footer>
+</body>
+</html>
